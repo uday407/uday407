@@ -1,59 +1,65 @@
-<h1 align="center">Hi 👋, I'm Nalla Uday Kumar</h1>
-<h3 align="center">A passionate Java Backend &amp; Full-Stack Developer from India</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:38bdf8&height=140&section=header&text=Nalla%20Uday%20Kumar&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Java%20Backend%20%26%20Full-Stack%20Developer%20%7C%20Hyderabad%2C%20India&descAlignY=65&descSize=16" width="100%" alt="Header Banner"/>
+</p>
 
-<img align="right" alt="Coding" width="320" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Java+Backend+%26+Full-Stack+Developer;Spring+Boot+%7C+REST+APIs+%7C+SQL+%7C+React.js;B.Tech+CSE+(2026)+%C2%B7+CGPA+8.16%2F10;Open+to+Software+Engineer+Roles" alt="Typing SVG" />
+</p>
 
-- 🎓 Computer Science Engineering graduate (2022–2026) · **CGPA: 8.16/10**
-- 🔭 I’m currently working on **Java, Spring Boot &amp; Full-Stack Backend Systems**
-- 🌱 I’m currently exploring **Microservices, Spring Security, JWT &amp; PostgreSQL Concurrency**
-- 💼 Former **Python Programming Intern @ CodSoft** (ML Breast Cancer Classification — **92% accuracy**)
-- 👨‍💻 All of my projects &amp; resume are available at **[nallaudaykumar.netlify.app](https://nallaudaykumar.netlify.app/)**
-- 💬 Ask me about **Java, Spring Boot, SQL, REST APIs, JDBC, JPA/Hibernate, React.js**
-- 📫 How to reach me: **[n.udaykumar2005@gmail.com](mailto:n.udaykumar2005@gmail.com)**
-- 📄 Download my Resume: **[Nalla_Uday_Kumar_Resume.pdf](https://nallaudaykumar.netlify.app/Nalla_Uday_Kumar_Resume.pdf)**
-
-<br clear="right"/>
-
-### Connect with me:
-<p align="left">
+<p align="center">
   <a href="https://nallaudaykumar.netlify.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-nallaudaykumar.netlify.app-0284c7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://nallaudaykumar.netlify.app/Nalla_Uday_Kumar_Resume.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/Resume-PDF-10b981?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/>
+    <img src="https://img.shields.io/badge/Resume-Download%20PDF-10b981?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume PDF"/>
   </a>
   <a href="https://www.linkedin.com/in/nalla-uday-kumar-0b1aa3282" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Nalla%20Uday%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:n.udaykumar2005@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-n.udaykumar2005%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-n.udaykumar2005%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
-### Languages and Tools:
-<p align="left">
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="java" width="44" height="44"/></a>&nbsp;&nbsp;
-  <a href="https://spring.io/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="spring" width="44" height="44"/></a>&nbsp;&nbsp;
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="react" width="44" height="44"/></a>&nbsp;&nbsp;
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="44" height="44"/></a>&nbsp;&nbsp;
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="postgresql" width="44" height="44"/></a>&nbsp;&nbsp;
-  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" alt="sqlite" width="44" height="44"/></a>&nbsp;&nbsp;
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="python" width="44" height="44"/></a>&nbsp;&nbsp;
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="html5" width="44" height="44"/></a>&nbsp;&nbsp;
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="css3" width="44" height="44"/></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="javascript" width="44" height="44"/></a>&nbsp;&nbsp;
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="pandas" width="44" height="44"/></a>&nbsp;&nbsp;
-  <a href="https://numpy.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="numpy" width="44" height="44"/></a>&nbsp;&nbsp;
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="44" height="44"/></a>&nbsp;&nbsp;
-  <a href="https://streamlit.io/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" alt="streamlit" width="44" height="44"/></a>&nbsp;&nbsp;
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="git" width="44" height="44"/></a>&nbsp;&nbsp;
-  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="vscode" width="44" height="44"/></a>&nbsp;&nbsp;
-  <a href="https://www.eclipse.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eclipse/eclipse-original.svg" alt="eclipse" width="44" height="44"/></a>
+---
+
+### 👨‍💻 About Me
+
+- 🎓 **Computer Science Engineering Graduate (2022–2026)** — Malla Reddy University, Hyderabad (**CGPA: 8.16/10**)
+- ⚙️ Focused on building reliable backend systems with **Java, Spring Boot, REST APIs, JDBC, JPA/Hibernate, and SQL**
+- 💼 **Python Programming Intern @ CodSoft** (Apr 2024) — Built a Breast Cancer Classification ML app (**~92% accuracy**)
+- 🔐 Hands-on with **JWT role-based authentication**, **PostgreSQL `PESSIMISTIC_WRITE` concurrency locking**, and **React.js**
+- 📫 Reach me directly: **[n.udaykumar2005@gmail.com](mailto:n.udaykumar2005@gmail.com)** · **+91 90599 76105**
+
+---
+
+### 🛠️ Tech Stack &amp; Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,react,mysql,postgres,sqlite,python,html,css,js,git,github,vscode,eclipse&perline=7" alt="Skills Grid" />
 </p>
 
-### Featured Projects:
-| Project | Tech Stack | Links |
-| :--- | :--- | :--- |
-| **📅 SmartScheduler-Plus** | Java, Spring Boot, React, MySQL, JWT | [Source Code](https://github.com/uday407/Smartschedule) · [Live Demo](https://nallaudaykumar-smartschedule.vercel.app) |
-| **🏠 Roommate Match** | Java, Spring Boot, React, PostgreSQL (`PESSIMISTIC_WRITE`) | [Source Code](https://github.com/uday407/rent-app) · [Live Demo](https://nallaudaykumar-rent-app.vercel.app/) |
-| **🔬 Breast Cancer Analytics** | Python, Scikit-learn, Pandas, NumPy, Streamlit | [Source Code](https://github.com/uday407/breast-cancer) · [Live Demo](https://breast-cancer-analytics.onrender.com/) |
+<p align="center">
+  <code>Java</code> · <code>Spring Boot</code> · <code>REST APIs</code> · <code>JDBC</code> · <code>JPA/Hibernate</code> · <code>SQL</code> · <code>MySQL</code> · <code>PostgreSQL</code> · <code>SQLite</code> · <code>React.js</code> · <code>Python</code> · <code>Scikit-learn</code> · <code>Pandas</code> · <code>NumPy</code> · <code>Streamlit</code> · <code>Git</code>
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Key Engineering Highlights | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **📅 SmartScheduler-Plus** | Academic timetable platform with HOD/Professor/Student RBAC, JWT auth, automated clash detection, approval workflow, pagination &amp; DB indexing | `Java` `Spring Boot` `React` `MySQL` `JWT` | [Code](https://github.com/uday407/Smartschedule) · [Live Demo](https://nallaudaykumar-smartschedule.vercel.app) |
+| **🏠 Roommate Match** | Multi-role rental platform (4 roles) with 15-min bed reservation &amp; PostgreSQL `PESSIMISTIC_WRITE` locking for safe concurrent bookings | `Java` `Spring Boot` `React` `PostgreSQL` | [Code](https://github.com/uday407/rent-app) · [Live Demo](https://nallaudaykumar-rent-app.vercel.app/) |
+| **🔬 Breast Cancer Analytics** | Benign vs Malignant tumor classifier using Random Forest (**~92% accuracy**), Pandas/NumPy preprocessing &amp; interactive Streamlit UI | `Python` `Scikit-learn` `Pandas` `Streamlit` | [Code](https://github.com/uday407/breast-cancer) · [Live Demo](https://breast-cancer-analytics.onrender.com/) |
+
+---
+
+### 🏆 Certifications &amp; Achievements
+
+- 📜 **Certifications:** Java Programming (*LearnQuest*) · Oracle Database Foundations · Python (*Google*) · Data Analytics Essentials (*Cisco*)
+- 💻 **Achievements:** Solved **150+ coding problems** on CodeTantra · Participated in a **24-hour Hackathon**
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:38bdf8&height=85&section=footer" width="100%" alt="Footer Wave"/>
+</p>

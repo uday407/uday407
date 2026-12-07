@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:38bdf8&height=140&section=header&text=Nalla%20Uday%20Kumar&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Java%20Backend%20%26%20Full-Stack%20Developer%20%7C%20Hyderabad%2C%20India&descAlignY=65&descSize=16" width="100%" alt="Header Banner"/>
-</p>
+<h1 align="center">Hi 👋, I'm Nalla Uday Kumar</h1>
+<h3 align="center">Java Backend &amp; Full-Stack Developer · Hyderabad, India</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Java+Backend+%26+Full-Stack+Developer;Spring+Boot+%7C+REST+APIs+%7C+SQL+%7C+React.js;B.Tech+CSE+(2026)+%C2%B7+CGPA+8.16%2F10;Open+to+Software+Engineer+Roles" alt="Typing SVG" />
@@ -59,7 +58,3 @@
 
 - 📜 **Certifications:** Java Programming (*LearnQuest*) · Oracle Database Foundations · Python (*Google*) · Data Analytics Essentials (*Cisco*)
 - 💻 **Achievements:** Solved **150+ coding problems** on CodeTantra · Participated in a **24-hour Hackathon**
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:38bdf8&height=85&section=footer" width="100%" alt="Footer Wave"/>
-</p>

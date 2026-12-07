@@ -1,13 +1,4 @@
-## Hi there 👋
-
-<!--
-**uday407/uday407** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...<h1 align="center">Hi 👋, I'm Nalla Uday Kumar</h1>
+<h1 align="center">Hi 👋, I'm Nalla Uday Kumar</h1>
 <h3 align="center">Java Backend &amp; Full-Stack Developer from Hyderabad, India</h3>
 
 <p align="center">
@@ -63,9 +54,3 @@ Here are some ideas to get you started:
 
 - 📜 **Java Programming** – LearnQuest | **Oracle – Database Foundations** | **Python** – Google | **Data Analytics Essentials** – Cisco
 - 💻 Solved **150+ coding problems** on CodeTantra &amp; participated in a **24-hour Hackathon**
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
